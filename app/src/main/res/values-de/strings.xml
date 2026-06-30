@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Blutdruck Tracker</string>
+
+    <string name="notif_channel_name">Blutdruck-Erinnerungen</string>
+    <string name="notif_channel_desc">Tägliche Erinnerung, Ihren Blutdruck zu messen und einzutragen</string>
+    <string name="notif_title">Zeit für Ihre Blutdruckmessung</string>
+    <string name="notif_text">Tippen Sie, um die heutige Messung einzutragen.</string>
+
+    <string name="history_title">Blutdruck</string>
+    <string name="action_settings">Einstellungen</string>
+    <string name="action_add_reading">Messung hinzufügen</string>
+    <string name="export_csv">Als CSV exportieren</string>
+    <string name="export_pdf">Als PDF exportieren</string>
+    <string name="no_readings_yet">Noch keine Messungen. Tippen Sie auf +, um Ihre erste hinzuzufügen.</string>
+
+    <string name="legend_systolic">Systolisch</string>
+    <string name="legend_diastolic">Diastolisch</string>
+    <string name="legend_pulse">Puls</string>
+    <string name="chart_empty_state">Erfassen Sie ein paar Messungen, um hier Ihren Trend zu sehen</string>
+
+    <string name="reading_value_format">%1$d/%2$d mmHg</string>
+    <string name="reading_pulse_suffix">  ·  %1$d bpm</string>
+    <string name="category_normal">Normal</string>
+    <string name="category_elevated">Erhöht</string>
+    <string name="category_stage1">Hoch (Stufe 1)</string>
+    <string name="category_stage2">Hoch (Stufe 2)</string>
+    <string name="category_crisis">Hypertensive Krise</string>
+
+    <string name="title_new_reading">Neue Messung</string>
+    <string name="title_edit_reading">Messung bearbeiten</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_delete">Löschen</string>
+    <string name="label_systolic">Systolisch (oberer Wert)</string>
+    <string name="label_diastolic">Diastolisch (unterer Wert)</string>
+    <string name="label_pulse">Puls (optional)</string>
+    <string name="label_note">Notiz (optional)</string>
+    <string name="label_photo_section">Foto des Messgeräts (optional)</string>
+    <string name="action_take_photo">Foto aufnehmen</string>
+    <string name="action_choose_gallery">Aus Galerie wählen</string>
+    <string name="ocr_running">Zahlen werden aus dem Foto gelesen…</string>
+    <string name="desc_reading_photo">Foto der Messung</string>
+    <string name="ocr_disclaimer">Bitte überprüfen Sie die Zahlen oben — die Texterkennung kann unscharfe oder spiegelnde Fotos falsch lesen.</string>
+    <string name="action_save">Speichern</string>
+
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_daily_reminder">Tägliche Erinnerung</string>
+    <string name="settings_reminder_time_format">Erinnerungszeit: %1$02d:%2$02d</string>
+    <string name="settings_bp_disclaimer">Die in der App angezeigten Blutdruckkategorien folgen gängigen klinischen Referenzwerten und dienen nur zur Information — sie sind keine medizinische Beratung. Sprechen Sie mit Ihrem Arzt darüber, was für Sie richtig ist.</string>
+    <string name="settings_language">Sprache</string>
+    <string name="lang_turkish">Türkçe</string>
+    <string name="lang_english">English</string>
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_portuguese">Português</string>
+
+    <string name="csv_col_date">Datum</string>
+    <string name="csv_col_time">Uhrzeit</string>
+    <string name="csv_col_systolic">Systolisch</string>
+    <string name="csv_col_diastolic">Diastolisch</string>
+    <string name="csv_col_pulse">Puls</string>
+    <string name="csv_col_note">Notiz</string>
+
+    <string name="pdf_report_title">Blutdruckbericht</string>
+    <string name="pdf_col_date">Datum</string>
+    <string name="pdf_col_time">Uhrzeit</string>
+    <string name="pdf_col_sys">Sys</string>
+    <string name="pdf_col_dia">Dia</string>
+    <string name="pdf_col_pulse">Puls</string>
+    <string name="pdf_col_note">Notiz</string>
+</resources>
